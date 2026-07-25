@@ -29,7 +29,7 @@ Built with [Tauri v2](https://v2.tauri.app/) (Rust) + [React](https://react.dev/
 
 ## Screenshots
 
-> _Add screenshots or a short GIF here — this is the single highest-impact addition for a UI-focused project._
+<p align="center"> <img src="./resources/screenshot.png" width="700" alt="llm.fit-ui screenshot"> </p>
 
 ## Getting started
 
