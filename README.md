@@ -1,5 +1,5 @@
 <div align="center">
-
+<p align="center"> <img src="./resources/logo.png" width="700" alt="llm.fit-ui logo"> </p>
 # llm.fit-ui
 
 **A cross-platform desktop GUI for LLM hardware fitting**
