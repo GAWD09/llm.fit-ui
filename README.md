@@ -82,12 +82,6 @@ llmfit-web/        React 18 SPA — filtering, comparison, simulation, downloads
 | GPU detection | `nvidia-smi`, `rocm-smi`, `system_profiler` |
 | Model downloads | Ollama |
 
-## Roadmap
-
-- [ ] Add screenshots / demo GIF
-- [ ] Linux ARM builds
-- [ ] Quantization-aware scoring
-- [ ] Export comparison results
 
 ## Contributing
 
